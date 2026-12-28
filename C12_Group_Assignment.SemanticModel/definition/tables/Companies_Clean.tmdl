@@ -1,0 +1,330 @@
+table Companies_Clean
+	lineageTag: b3722406-c067-5290-aae7-55b7cac4f744
+
+	column SNo
+		dataType: int64
+		formatString: 0
+		lineageTag: 81c4f02d-728b-5407-9f8b-9488a25d1373
+		summarizeBy: none
+		sourceColumn: SNo
+
+	column Company_Name
+		dataType: string
+		lineageTag: 3b039c44-f151-5b90-adb9-d1f2018dc03b
+		summarizeBy: none
+		sourceColumn: Company_Name
+
+	column Domain
+		dataType: string
+		lineageTag: c2b194c4-a415-5fd8-aef5-af4fdc2b6307
+		summarizeBy: none
+		sourceColumn: Domain
+
+	column Overview
+		dataType: string
+		lineageTag: b9f33454-d452-5cc4-8d73-4e8b3e068c9c
+		summarizeBy: none
+		sourceColumn: Overview
+
+	column Founded_Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 9e81d29c-4a72-50f7-9fc2-b3557221aa63
+		summarizeBy: none
+		sourceColumn: Founded_Year
+
+	column Country
+		dataType: string
+		lineageTag: eebd430d-fd18-53a0-8bca-d49f8540e0a3
+		summarizeBy: none
+		sourceColumn: Country
+
+	column State
+		dataType: string
+		lineageTag: 6d6f4719-4165-5536-956a-55a6ef733c00
+		summarizeBy: none
+		sourceColumn: State
+
+	column City
+		dataType: string
+		lineageTag: 263c2708-dba5-577c-9195-9a881cd0bdaa
+		summarizeBy: none
+		sourceColumn: City
+
+	column Primary_Sector
+		dataType: string
+		lineageTag: be9a591b-f37a-5436-91d3-134016db2549
+		summarizeBy: none
+		sourceColumn: Primary_Sector
+
+	column Sub_Sector
+		dataType: string
+		lineageTag: f53b4faa-ca0f-5347-aa32-4c6a358b0eaf
+		summarizeBy: none
+		sourceColumn: Sub_Sector
+
+	column Full_Sector
+		dataType: string
+		lineageTag: 9c58a86c-e644-580c-a6ad-3514588544c5
+		summarizeBy: none
+		sourceColumn: Full_Sector
+
+	column Business_Model
+		dataType: string
+		lineageTag: 6133655d-823b-518f-aeec-ff0ca8e9a987
+		summarizeBy: none
+		sourceColumn: Business_Model
+
+	column Founder_Highlights
+		dataType: string
+		lineageTag: 7ad5ea71-b5a5-5387-9993-2d5ca43f03cf
+		summarizeBy: none
+		sourceColumn: Founder_Highlights
+
+	column Company_Stage
+		dataType: string
+		lineageTag: a2c4b2aa-a9bf-5efe-ac30-d247ffee0027
+		summarizeBy: none
+		sourceColumn: Company_Stage
+
+	column Is_Funded
+		dataType: string
+		lineageTag: c2baa99e-e73d-5e6f-8029-ca1491a60cda
+		summarizeBy: none
+		sourceColumn: Is_Funded
+
+	column Total_Funding_USD
+		dataType: double
+		formatString: #,0
+		lineageTag: ebfafbd6-8aa2-5565-9419-7c928807b607
+		summarizeBy: sum
+		sourceColumn: Total_Funding_USD
+
+	column Latest_Funded_Amount_USD
+		dataType: double
+		formatString: #,0
+		lineageTag: 748d2235-9f40-5596-92cd-af8f2d77e7ae
+		summarizeBy: sum
+		sourceColumn: Latest_Funded_Amount_USD
+
+	column Latest_Funded_Date
+		dataType: string
+		lineageTag: ba30fc7a-27a8-58a8-931a-c2b7d4c7c03c
+		summarizeBy: none
+		sourceColumn: Latest_Funded_Date
+
+	column Latest_Valuation_USD
+		dataType: double
+		formatString: #,0
+		lineageTag: 09a1fec4-7e5a-50c1-8e05-4ddce7d2901d
+		summarizeBy: sum
+		sourceColumn: Latest_Valuation_USD
+
+	column Latest_Market_Cap_USD
+		dataType: double
+		formatString: #,0
+		lineageTag: 68f5ae1a-70af-5724-917c-11bea63f8671
+		summarizeBy: sum
+		sourceColumn: Latest_Market_Cap_USD
+
+	column Annual_Revenue_USD
+		dataType: double
+		formatString: #,0
+		lineageTag: df3f4362-cc9f-5371-8ffc-d58136eb1df4
+		summarizeBy: sum
+		sourceColumn: Annual_Revenue_USD
+
+	column Revenue_Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 4f3e33fe-46a4-5b57-8360-68519ce2ed66
+		summarizeBy: none
+		sourceColumn: Revenue_Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Annual_Net_Profit_USD
+		dataType: double
+		formatString: #,0
+		lineageTag: 4828900f-bc0b-579b-b457-9b032ec3f591
+		summarizeBy: sum
+		sourceColumn: Annual_Net_Profit_USD
+
+	column Annual_EBITDA_USD
+		dataType: double
+		formatString: #,0
+		lineageTag: 48d4b657-b476-59ec-936c-8ac0baddedd8
+		summarizeBy: sum
+		sourceColumn: Annual_EBITDA_USD
+
+	column Employee_Count
+		dataType: double
+		formatString: #,0
+		lineageTag: 3615567b-d909-5cb7-a463-a603719bfdb0
+		summarizeBy: sum
+		sourceColumn: Employee_Count
+
+	column Is_IPO
+		dataType: string
+		lineageTag: 460f4679-ebe7-57ed-bd1d-89cf6a1d1e04
+		summarizeBy: none
+		sourceColumn: Is_IPO
+
+	column IPO_Date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 392d11ef-4a4a-5b8a-aea8-e56fc2b6016d
+		summarizeBy: none
+		sourceColumn: IPO_Date
+
+	column Is_Acquired
+		dataType: string
+		lineageTag: 6703dd8b-0f83-55a0-b930-7a5561a20051
+		summarizeBy: none
+		sourceColumn: Is_Acquired
+
+	column Acquired_By
+		dataType: string
+		lineageTag: 0a7f8046-0aa8-547b-b69c-d7bc2fa3e84a
+		summarizeBy: none
+		sourceColumn: Acquired_By
+
+	column Is_Deadpooled
+		dataType: string
+		lineageTag: e6a57bc8-44f0-5fd2-8109-495f45f7c169
+		summarizeBy: none
+		sourceColumn: Is_Deadpooled
+
+	column Soonicorn_Status
+		dataType: string
+		lineageTag: 4e84c00a-c956-59d7-8508-c81aea68a8f4
+		summarizeBy: none
+		sourceColumn: Soonicorn_Status
+
+	column Tracxn_Score
+		dataType: double
+		formatString: 0.0
+		lineageTag: c5105823-b8db-516f-b7bb-551e1dd18488
+		summarizeBy: average
+		sourceColumn: Tracxn_Score
+
+	column Editor_Rating
+		dataType: int64
+		formatString: 0
+		lineageTag: 20cbeaef-a779-57c1-a182-f9692c30ccb4
+		summarizeBy: none
+		sourceColumn: Editor_Rating
+
+	column Profit_Margin_Pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: afb31ee3-e7df-517c-a535-0b12d3b90768
+		summarizeBy: average
+		sourceColumn: Profit_Margin_Pct
+
+	column EBITDA_Margin_Pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 7cd9d22f-4014-5e61-97a1-e973176e7122
+		summarizeBy: average
+		sourceColumn: EBITDA_Margin_Pct
+
+	column Is_Profitable
+		dataType: string
+		lineageTag: 88669653-da4c-5e7e-86cf-7c92aea5588b
+		summarizeBy: none
+		sourceColumn: Is_Profitable
+
+	column Revenue_to_Funding_Ratio
+		dataType: double
+		formatString: 0.0
+		lineageTag: 00130613-caae-5e91-8abe-ed70fdba4eed
+		summarizeBy: average
+		sourceColumn: Revenue_to_Funding_Ratio
+
+	column Funding_Bracket
+		dataType: string
+		lineageTag: 4c99dbfe-cd2d-5c78-9071-fe5c95b38ffc
+		summarizeBy: none
+		sourceColumn: Funding_Bracket
+
+	column Outcome
+		dataType: string
+		lineageTag: 841b346a-d018-5eda-b9d9-bb956a677eaa
+		summarizeBy: none
+		sourceColumn: Outcome
+
+	column Company_Age
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a9168c0-b627-5f98-a249-0829451d6a1d
+		summarizeBy: none
+		sourceColumn: Company_Age
+
+	column Revenue_Per_Employee
+		dataType: double
+		formatString: #,0
+		lineageTag: dd3e68e2-3f95-5bbd-a3fc-95a4ede4c723
+		summarizeBy: sum
+		sourceColumn: Revenue_Per_Employee
+
+	column Funding_Per_Employee
+		dataType: double
+		formatString: #,0
+		lineageTag: b1d41b25-576b-578e-852d-68e3bc91486d
+		summarizeBy: sum
+		sourceColumn: Funding_Per_Employee
+
+	column Stage_Order = SWITCH(Companies_Clean[Company_Stage], "Seed", 1, "Early Stage", 2, "Series A", 3, "Series B", 4, "Series C", 5, "Series D", 6, "Series E", 7, "Series F", 8, "Series H", 9, "Public", 10, "Acquired", 11, "Acqui-Hired", 12, "Deadpooled", 13, 99)
+		dataType: int64
+		formatString: 0
+		lineageTag: ca531412-d2f9-565a-968f-d6aef228fe79
+		summarizeBy: none
+
+	column Funnel_Stage = Companies_Clean[Company_Stage]
+		dataType: string
+		lineageTag: 82e59465-136a-5b52-a41c-2d448e6eafe0
+		summarizeBy: none
+		sortByColumn: Stage_Order
+
+	column Outcome_Rank = SWITCH(Companies_Clean[Outcome], "Unicorn/Decacorn", 1, "Soonicorn", 2, "Minicorn", 3, "Active", 4, "Acquired", 5, "Deadpooled", 6, 99)
+		dataType: int64
+		formatString: 0
+		lineageTag: 1ea5bf68-0c01-5984-bace-8461160ab436
+		summarizeBy: none
+
+	column Outcome_Label = Companies_Clean[Outcome]
+		dataType: string
+		lineageTag: 19ac3a52-5040-578a-8d0b-d994f35e442d
+		summarizeBy: none
+		sortByColumn: Outcome_Rank
+
+	column Team_Size_Order = SWITCH(TRUE(), ISBLANK(Companies_Clean[Employee_Count]), BLANK(), Companies_Clean[Employee_Count] <= 10, 1, Companies_Clean[Employee_Count] <= 50, 2, Companies_Clean[Employee_Count] <= 200, 3, Companies_Clean[Employee_Count] <= 1000, 4, 5)
+		dataType: int64
+		formatString: 0
+		lineageTag: e77a128c-eee2-5d5d-800d-b25d72b42440
+		summarizeBy: none
+
+	column Team_Size_Band = SWITCH(TRUE(), ISBLANK(Companies_Clean[Employee_Count]), BLANK(), Companies_Clean[Employee_Count] <= 10, "1-10", Companies_Clean[Employee_Count] <= 50, "11-50", Companies_Clean[Employee_Count] <= 200, "51-200", Companies_Clean[Employee_Count] <= 1000, "201-1000", "1000+")
+		dataType: string
+		lineageTag: 206a2afc-142d-5750-8aae-a0af56532d39
+		summarizeBy: none
+		sortByColumn: Team_Size_Order
+
+	column Founder_Type = IF(LEN(Companies_Clean[Founder_Highlights]) > 0, "Serial founder", "No serial-founder flag")
+		dataType: string
+		lineageTag: e3b0d30c-abaf-5f0b-b72f-b706c72df6d6
+		summarizeBy: none
+
+	partition Companies_Clean = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Companies_Clean.csv"),[Delimiter=",", Columns=42, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"SNo", Int64.Type}, {"Company_Name", type text}, {"Domain", type text}, {"Overview", type text}, {"Founded_Year", Int64.Type}, {"Country", type text}, {"State", type text}, {"City", type text}, {"Primary_Sector", type text}, {"Sub_Sector", type text}, {"Full_Sector", type text}, {"Business_Model", type text}, {"Founder_Highlights", type text}, {"Company_Stage", type text}, {"Is_Funded", type text}, {"Total_Funding_USD", type number}, {"Latest_Funded_Amount_USD", type number}, {"Latest_Funded_Date", type text}, {"Latest_Valuation_USD", type number}, {"Latest_Market_Cap_USD", type number}, {"Annual_Revenue_USD", type number}, {"Revenue_Date", type date}, {"Annual_Net_Profit_USD", type number}, {"Annual_EBITDA_USD", type number}, {"Employee_Count", type number}, {"Is_IPO", type text}, {"IPO_Date", type datetime}, {"Is_Acquired", type text}, {"Acquired_By", type text}, {"Is_Deadpooled", type text}, {"Soonicorn_Status", type text}, {"Tracxn_Score", type number}, {"Editor_Rating", Int64.Type}, {"Profit_Margin_Pct", type number}, {"EBITDA_Margin_Pct", type number}, {"Is_Profitable", type text}, {"Revenue_to_Funding_Ratio", type number}, {"Funding_Bracket", type text}, {"Outcome", type text}, {"Company_Age", Int64.Type}, {"Revenue_Per_Employee", type number}, {"Funding_Per_Employee", type number}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

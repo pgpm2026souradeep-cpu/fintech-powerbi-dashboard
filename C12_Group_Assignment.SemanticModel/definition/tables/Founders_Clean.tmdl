@@ -1,0 +1,51 @@
+table Founders_Clean
+	lineageTag: 9ece3c19-56d9-5126-91e0-8a6cd22a5736
+
+	column Founder_Name
+		dataType: string
+		lineageTag: acfdafe7-721c-5286-b3ca-957f55e9a56f
+		summarizeBy: none
+		sourceColumn: Founder_Name
+
+	column Title
+		dataType: string
+		lineageTag: 73985483-a82e-56ef-84ab-713d41ecfa2a
+		summarizeBy: none
+		sourceColumn: Title
+
+	column Company_Name
+		dataType: string
+		lineageTag: a887d6aa-7675-59b2-bf03-d4a724181110
+		summarizeBy: none
+		sourceColumn: Company_Name
+
+	column Domain
+		dataType: string
+		lineageTag: b2352fc7-9888-56b6-aecd-b51c40eb8a0e
+		summarizeBy: none
+		sourceColumn: Domain
+
+	column Location
+		dataType: string
+		lineageTag: dc37cde6-eb3e-5525-9a84-462d4014ecf0
+		summarizeBy: none
+		sourceColumn: Location
+
+	column Founder_Highlights
+		dataType: string
+		lineageTag: 52f15749-2486-5fa4-a577-f0f7f6fee9b5
+		summarizeBy: none
+		sourceColumn: Founder_Highlights
+
+	partition Founders_Clean = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Founders_Clean.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Founder_Name", type text}, {"Title", type text}, {"Company_Name", type text}, {"Domain", type text}, {"Location", type text}, {"Founder_Highlights", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

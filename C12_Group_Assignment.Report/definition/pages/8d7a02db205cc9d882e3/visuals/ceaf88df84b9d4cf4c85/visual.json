@@ -1,0 +1,91 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "ceaf88df84b9d4cf4c85",
+  "position": {
+    "x": 32,
+    "y": 810,
+    "z": 4000,
+    "height": 240,
+    "width": 1856,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Digital Lending and Payments absorb 48% of all funding. The smaller sectors are where the profitability is: internet-first insurance (35%), Banking Tech (34%) and Crypto (33%) all beat the 25% average among reporting companies.",
+                    "textStyle": {
+                      "fontFamily": "Times New Roman",
+                      "fontSize": "22pt",
+                      "color": "#1B2838"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1B2838'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Key takeaway: Digital Lending and Payments absorb 48% of all funding. The smaller sectors are where the profitability is: internet-first insurance (35%), Banking Tech (34%) and Crypto (33%) all beat the 25% average among reporting companies.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

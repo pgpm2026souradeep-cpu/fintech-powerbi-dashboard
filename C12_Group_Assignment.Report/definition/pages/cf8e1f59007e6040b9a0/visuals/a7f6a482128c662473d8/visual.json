@@ -1,0 +1,95 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "a7f6a482128c662473d8",
+  "position": {
+    "x": 32.5,
+    "y": 20,
+    "z": 5000,
+    "height": 127.5,
+    "width": 1410,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The Landscape",
+                    "textStyle": {
+                      "fontFamily": "Times New Roman",
+                      "fontSize": "24pt",
+                      "color": "#00bfa6"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "India's $23B FinTech Bet",
+                    "textStyle": {
+                      "fontSize": "28pt",
+                      "color": "#f20606"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "719 funded companies. $22.7 billion raised. A decade of explosive growth",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "color": "#91a4ad"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "padding": [
+        {
+          "properties": {
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

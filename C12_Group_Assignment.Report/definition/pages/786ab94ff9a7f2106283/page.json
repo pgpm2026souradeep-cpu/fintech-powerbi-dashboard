@@ -1,0 +1,48 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "786ab94ff9a7f2106283",
+  "displayName": "Company Profile",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "96ea00765b5e42bdc3ba",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Companies_Clean"
+              }
+            },
+            "Property": "Company_Name"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "e2b21c052918214065d7",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "Param_Company_Name",
+        "boundFilter": "96ea00765b5e42bdc3ba",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Companies_Clean"
+              }
+            },
+            "Property": "Company_Name"
+          }
+        }
+      }
+    ]
+  },
+  "visibility": "HiddenInViewMode",
+  "type": "Drillthrough"
+}

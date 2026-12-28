@@ -1,0 +1,8 @@
+relationship ddf6e900-c543-53c3-9777-5f3f566ae694
+	fromColumn: Founders_Clean.Domain
+	toColumn: Companies_Clean.Domain
+
+relationship 58d9de3b-2782-5a6b-aca2-024b68c5b0d7
+	fromColumn: Trends_5Year.Domain
+	toColumn: Companies_Clean.Domain
+

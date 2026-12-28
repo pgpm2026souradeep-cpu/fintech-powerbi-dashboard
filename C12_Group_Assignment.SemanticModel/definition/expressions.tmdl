@@ -1,0 +1,5 @@
+expression DataFolder = "D:\Documents\Souradeep Ghosh\STUDIES PGPM\BROAD CUSTOMISATION\DVST\Project\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 71f9ba15-a56f-5335-847c-f4ff06b7aa9a
+
+	annotation PBI_ResultType = Text
+

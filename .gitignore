@@ -1,0 +1,11 @@
+.env
+*.env
+!.env.example
+node_modules/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
+~$*
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

@@ -1,0 +1,172 @@
+table ALL_measures
+	lineageTag: 008d06b6-17cd-5446-9ab4-f3edb1d4cf51
+
+	measure 'Total Compamies' = countrows(Companies_Clean)
+		formatString: #,0
+		lineageTag: 140eaaa3-b944-54a6-9617-c4c1a43907bd
+
+	measure 'Total Fundings' = Sum(Companies_Clean[Total_Funding_USD])/1000000000
+		formatString: \$0.0\B
+		lineageTag: 97c38a6a-9888-5ba2-b91d-372d06ca3ba8
+
+	measure Unicorns = CALCULATE(COUNTROWS(Companies_Clean),Companies_Clean[Outcome]="Unicorn/Decacorn")
+		formatString: #,0
+		lineageTag: 0d4ea31c-4f6e-578a-a755-7e94f38b4816
+
+	measure 'Avg Tracxn Store' = AVERAGE(Companies_Clean[Tracxn_Score])
+		formatString: 0.0
+		lineageTag: c0710d54-29a0-570b-9abf-956f0319c74c
+
+	measure '% Profitability' = Divide(CALCULATE(COUNTROWS(Companies_Clean),Companies_Clean[Is_Profitable]="Yes"),COUNTROWS(Companies_Clean))
+		formatString: 0%
+		lineageTag: 861d59c1-1f78-5714-92cc-c2d276dc3d74
+
+	measure 'Avg Funding Per Company' = AVERAGE(Companies_Clean[Total_Funding_USD])
+		formatString: \$#,0
+		lineageTag: fb5e750d-c739-5d59-9a57-48a47bcdc904
+
+	measure 'Revenue to Funding' = DIVIDE(SUM(Companies_Clean[Annual_Revenue_USD]), SUM(Companies_Clean[Total_Funding_USD]))
+		formatString: 0.00
+		lineageTag: 2d0bee72-ddb9-5afc-b613-33f897ea1693
+
+	measure 'Seed Companies' = CALCULATE(COUNTROWS(Companies_Clean), Companies_Clean[Company_Stage] = "Seed")
+		formatString: #,0
+		lineageTag: 3b6d2e73-7942-5a8d-94ea-2bdd2284887e
+
+	measure 'Funnel Base' = CALCULATE(COUNTROWS(Companies_Clean), Companies_Clean[Company_Stage] IN {"Seed","Series A","Series B","Series C","Series D","Series E","Series F","Series H","Public"})
+		formatString: #,0
+		lineageTag: 3d7c1141-1698-539c-b1e2-460a48387e58
+
+	measure 'Series A+ %' = DIVIDE(CALCULATE(COUNTROWS(Companies_Clean), Companies_Clean[Company_Stage] IN {"Series A","Series B","Series C","Series D","Series E","Series F","Series H","Public"}), [Funnel Base])
+		formatString: 0%
+		lineageTag: bf969b4b-aff1-5287-a600-6e323836d999
+
+	measure 'Series B+ %' = DIVIDE(CALCULATE(COUNTROWS(Companies_Clean), Companies_Clean[Company_Stage] IN {"Series B","Series C","Series D","Series E","Series F","Series H","Public"}), [Funnel Base])
+		formatString: 0%
+		lineageTag: 30d4e764-c225-50dc-8bbb-f0cc3e34ace4
+
+	measure 'Series D+ %' = DIVIDE(CALCULATE(COUNTROWS(Companies_Clean), Companies_Clean[Company_Stage] IN {"Series D","Series E","Series F","Series H","Public"}), [Funnel Base])
+		formatString: 0.0%
+		lineageTag: 3ed8bfc1-5a3f-5c04-a928-9f3bf83563af
+
+	measure 'Profitable Companies' = CALCULATE(COUNTROWS(Companies_Clean), Companies_Clean[Is_Profitable] = "Yes")
+		formatString: #,0
+		lineageTag: 64b6e493-a9aa-5478-a0b6-8cfc5afeff2a
+
+	measure 'Loss-Making Companies' = CALCULATE(COUNTROWS(Companies_Clean), Companies_Clean[Is_Profitable] = "No")
+		formatString: #,0
+		lineageTag: 5d3d8afd-3bf1-5e34-a0e7-4748e03fbdf7
+
+	measure '% Profitable (Reporting)' = DIVIDE([Profitable Companies], [Profitable Companies] + [Loss-Making Companies])
+		formatString: 0%
+		lineageTag: 691d7d01-9976-5114-a8a8-0a3968aa5e44
+
+	measure 'Revenue 2022 ($B)' = CALCULATE(SUM(Trends_5Year[Revenue_USD]), Trends_5Year[Year] = 2022) / 1000000000
+		formatString: \$0.0\B
+		lineageTag: 79edbe2a-2eb9-5e77-9acc-93bedbef3a5b
+
+	measure 'Revenue 2025 ($B)' = CALCULATE(SUM(Trends_5Year[Revenue_USD]), Trends_5Year[Year] = 2025) / 1000000000
+		formatString: \$0.0\B
+		lineageTag: 808f0027-91cf-53ce-ab39-54d859a730e6
+
+	measure 'Revenue Growth 2022-25' = DIVIDE([Revenue 2025 ($B)], [Revenue 2022 ($B)]) - 1
+		formatString: 0%
+		lineageTag: 25b681e3-5163-5180-b252-db4062395093
+
+	measure 'Selection Summary' = FORMAT([Total Compamies], "#,0") & " companies  |  $" & FORMAT([Total Fundings], "0.0") & "B raised  |  " & FORMAT([% Profitable (Reporting)], "0%") & " profitable"
+		lineageTag: 24282131-1e5f-570a-a46c-291b956612a0
+
+	measure 'Selected Sub-Sector' = SELECTEDVALUE(Companies_Clean[Sub_Sector], "All sub-sectors")
+		lineageTag: bed9c30a-dcd7-5ff7-ac26-b4909516d46c
+
+	measure 'Selected City' = SELECTEDVALUE(Companies_Clean[City], "All cities")
+		lineageTag: 7dbb6083-9dd9-5b18-9b6a-e4557e6c6531
+
+	measure 'Selected Company' = SELECTEDVALUE(Companies_Clean[Company_Name], "All companies")
+		lineageTag: 29beca5e-3c13-5539-8adb-c408da6cb136
+
+	measure 'Funding (USD)' = SUM(Companies_Clean[Total_Funding_USD])
+		formatString: \$#,0
+		lineageTag: 3dd2be93-cfe6-5919-87d0-3d8407601dcb
+
+	measure 'Annual Revenue (USD)' = SUM(Companies_Clean[Annual_Revenue_USD])
+		formatString: \$#,0
+		lineageTag: 19b6cd94-68ff-587a-a59b-1097f3912ba4
+
+	measure 'Net Profit (USD)' = SUM(Companies_Clean[Annual_Net_Profit_USD])
+		formatString: \$#,0;-\$#,0
+		lineageTag: f05dc474-7fc2-575b-acc7-680550b9b520
+
+	measure Employees = SUM(Companies_Clean[Employee_Count])
+		formatString: #,0
+		lineageTag: 784a6e7e-29f3-5fd7-94d4-514c3ba86608
+
+	measure 'Employees LFL' = VAR Cohort = FILTER(VALUES(Trends_5Year[Domain]), CALCULATE(SUM(Trends_5Year[Employee_Count]), Trends_5Year[Year] = 2022) > 0 && CALCULATE(SUM(Trends_5Year[Employee_Count]), Trends_5Year[Year] = 2025) > 0 && CALCULATE(SUM(Trends_5Year[Revenue_USD]), Trends_5Year[Year] = 2022) > 0 && CALCULATE(SUM(Trends_5Year[Revenue_USD]), Trends_5Year[Year] = 2025) > 0) RETURN SUMX(Cohort, CALCULATE(SUM(Trends_5Year[Employee_Count])))
+		formatString: #,0
+		lineageTag: 00195f3b-1f60-5785-9943-4c8154280a14
+
+	measure 'Revenue LFL' = VAR Cohort = FILTER(VALUES(Trends_5Year[Domain]), CALCULATE(SUM(Trends_5Year[Employee_Count]), Trends_5Year[Year] = 2022) > 0 && CALCULATE(SUM(Trends_5Year[Employee_Count]), Trends_5Year[Year] = 2025) > 0 && CALCULATE(SUM(Trends_5Year[Revenue_USD]), Trends_5Year[Year] = 2022) > 0 && CALCULATE(SUM(Trends_5Year[Revenue_USD]), Trends_5Year[Year] = 2025) > 0) RETURN SUMX(Cohort, CALCULATE(SUM(Trends_5Year[Revenue_USD])))
+		formatString: \$#,0
+		lineageTag: 905729cb-4864-5f2c-92d6-88ad4be751e5
+
+	measure 'Revenue per Employee LFL' = DIVIDE([Revenue LFL], [Employees LFL])
+		formatString: \$#,0
+		lineageTag: 4daeeccb-6cf9-5898-a612-3a4ca5c8d417
+
+	measure 'LFL Employees 2022' = CALCULATE([Employees LFL], Trends_5Year[Year] = 2022)
+		formatString: #,0
+		lineageTag: e1fd18fd-e9cd-51bc-aa98-2e45b36405b7
+
+	measure 'LFL Employees 2025' = CALCULATE([Employees LFL], Trends_5Year[Year] = 2025)
+		formatString: #,0
+		lineageTag: b3f971f4-003e-536d-89ff-9369b7d7888d
+
+	measure 'LFL Headcount Growth' = DIVIDE([LFL Employees 2025], [LFL Employees 2022]) - 1
+		formatString: 0%
+		lineageTag: a5f4d5f9-e929-5e8c-8628-69a81e28fcb3
+
+	measure 'LFL Rev per Employee 2022' = CALCULATE([Revenue per Employee LFL], Trends_5Year[Year] = 2022)
+		formatString: \$#,0
+		lineageTag: 232224b2-7c4d-5968-ac02-d8bb9f5c19c3
+
+	measure 'LFL Rev per Employee 2025' = CALCULATE([Revenue per Employee LFL], Trends_5Year[Year] = 2025)
+		formatString: \$#,0
+		lineageTag: 4d155621-872f-5e00-98f4-9ef0bccfe283
+
+	measure 'Serial Founder Share (All)' = DIVIDE(CALCULATE(COUNTROWS(Companies_Clean), Companies_Clean[Founder_Type] = "Serial founder"), COUNTROWS(Companies_Clean))
+		formatString: 0%
+		lineageTag: 0b6e06b3-6d9b-533b-a49d-975eb9e6721c
+
+	measure 'Serial Founder Share (Unicorns)' = DIVIDE(CALCULATE([Unicorns], Companies_Clean[Founder_Type] = "Serial founder"), [Unicorns])
+		formatString: 0%
+		lineageTag: 952b3db9-7ee2-5213-aee9-6ca45a05da1c
+
+	measure 'Unicorn Rate (Serial)' = DIVIDE(CALCULATE([Unicorns], Companies_Clean[Founder_Type] = "Serial founder"), CALCULATE(COUNTROWS(Companies_Clean), Companies_Clean[Founder_Type] = "Serial founder"))
+		formatString: 0.0%
+		lineageTag: d7006d0b-d3f7-5de3-8c60-b21433a74714
+
+	measure 'Unicorn Rate (Non-serial)' = DIVIDE(CALCULATE([Unicorns], Companies_Clean[Founder_Type] = "No serial-founder flag"), CALCULATE(COUNTROWS(Companies_Clean), Companies_Clean[Founder_Type] = "No serial-founder flag"))
+		formatString: 0.0%
+		lineageTag: cc27b67c-d985-5059-86f9-5836288156b4
+
+	measure 'Serial Founder Edge' = DIVIDE([Unicorn Rate (Serial)], [Unicorn Rate (Non-serial)])
+		formatString: 0.0\x
+		lineageTag: 284e715e-b065-5810-a6e7-c0264c331bbd
+
+	column Column1
+		dataType: string
+		isHidden
+		lineageTag: b0138e86-982d-5f17-ae85-e2070b9a8389
+		summarizeBy: none
+		sourceColumn: Column1
+
+	partition ALL_measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Column1 = text], {})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

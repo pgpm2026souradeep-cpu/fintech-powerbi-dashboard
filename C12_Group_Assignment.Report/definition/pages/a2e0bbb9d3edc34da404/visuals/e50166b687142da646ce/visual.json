@@ -1,0 +1,91 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "e50166b687142da646ce",
+  "position": {
+    "x": 660,
+    "y": 725,
+    "z": 5000,
+    "height": 325,
+    "width": 1228,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "17 of 19 unicorns were founded by serial founders, who lead only 49% of all companies. Their unicorn rate is 4.8% against 0.5% for everyone else, and they raise $45.0M on average against $18.6M.",
+                    "textStyle": {
+                      "fontFamily": "Times New Roman",
+                      "fontSize": "22pt",
+                      "color": "#1B2838"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1B2838'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Key takeaway: 17 of 19 unicorns were founded by serial founders, who lead only 49% of all companies. Their unicorn rate is 4.8% against 0.5% for everyone else, and they raise $45.0M on average against $18.6M.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,21 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DataFolder","Companies_Clean","Founders_Clean","Trends_5Year","ALL_measures"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table ALL_measures
+ref table Companies_Clean
+ref table Founders_Clean
+ref table Trends_5Year
+
+ref cultureInfo en-US
+

@@ -1,0 +1,91 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "483b0ed01b24aa70b9b7",
+  "position": {
+    "x": 32,
+    "y": 785,
+    "z": 4000,
+    "height": 265,
+    "width": 1856,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Reported ecosystem revenue grew from $4.3B (2022) to $11.4B (2025), about 39% a year. The top 10 companies alone earn 48% of 2025 revenue, and more companies report each year, so part of the growth is better disclosure. 2026 is a partial year.",
+                    "textStyle": {
+                      "fontFamily": "Times New Roman",
+                      "fontSize": "22pt",
+                      "color": "#1B2838"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1B2838'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Key takeaway: Reported ecosystem revenue grew from $4.3B (2022) to $11.4B (2025), about 39% a year. The top 10 companies alone earn 48% of 2025 revenue, and more companies report each year, so part of the growth is better disclosure. 2026 is a partial year.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
